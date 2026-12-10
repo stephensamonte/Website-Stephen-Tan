@@ -3,13 +3,13 @@
 This is my personal website. This is where I show case projects I have or am working on. 
 
 URL to deployed website:
-- https://stephen-tan-website.web.app/
-- https://stephen-tan-website.firebaseapp.com/
+- https://stephent.dev/
 
 ## Notes
 
 - This website isn't perfect. There's only so much one person can do. Early on I opted to use a template as a base so that I don't have to waste so much time making it look good for different devices.
-- I do not have a custom domain URL because $12 a year is a cost that is not necessary. I think that having firebaseapp in the url tells people that I use Firebase for people familiar with their services. Also I expect most people to find this link via clicking on my electronic resume or social media sites (Github & LinkedIn). 
+- The site is served from GitHub Pages on the custom domain stephent.dev (CNAME in `docs/CNAME`).
+- The old Firebase hosting (stephen-tan-website.web.app) is scheduled for decommission — see [FIREBASE-DECOMMISSION.md](FIREBASE-DECOMMISSION.md). It still serves an outdated 2021 version of this site until then.
 - This website replaces my first website: https://sites.google.com/site/stephensamontetan/ 
 
 ## Environment 
@@ -18,13 +18,17 @@ URL to deployed website:
 
 ## Deploying Website
 
-1. Install [Firebase CLI](https://firebase.google.com/docs/cli)
-2. In the project root directory, run `$ firebase deploy`. You will be prompted to login with your firebase credentials.
+This site is served by GitHub Pages from the `docs/` folder on the `main` branch.
+
+1. Commit changes to `docs/` on `main` and push.
+2. GitHub Pages rebuilds automatically; confirm the build at https://github.com/stephensamonte/Website-Stephen-Tan/deployments/activity_log.
+
+The previous Firebase hosting path (`firebase deploy`) is retired; see [FIREBASE-DECOMMISSION.md](FIREBASE-DECOMMISSION.md).
 
 ## References
 
 - Initial Project Template Design From: https://html5up.net/
-- Project is hosted on Firebase: https://firebase.google.com/
+- Project is hosted on GitHub Pages: https://pages.github.com/
 
 ## Journal
 
@@ -45,3 +49,7 @@ URL to deployed website:
 - 2023-01-07
   - Moved Hosting from Firebase to GitHub Pages
   - Added custom domain stephent.dev
+- 2026-12-10
+  - Updated README: deploy target is GitHub Pages (stephent.dev), Firebase hosting marked for decommission
+  - Added FIREBASE-DECOMMISSION.md checklist
+  - Tagged CaughtUp links with UTM params (utm_source=stephent.dev&utm_medium=referral) for referral tracking
